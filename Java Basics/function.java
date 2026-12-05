@@ -1,0 +1,12 @@
+public class function
+{
+    public static void main(String[] args)
+    {
+        enumadudilla();
+    }
+    
+        public static void enumadudilla()
+    {
+        
+    }
+}

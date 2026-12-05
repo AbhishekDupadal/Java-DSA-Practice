@@ -1,0 +1,406 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "MethodOverloading",
+            "request": "launch",
+            "mainClass": "MethodOverloading",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "OneObjectForOneMethod",
+            "request": "launch",
+            "mainClass": "OneObjectForOneMethod",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "InstanceMethods",
+            "request": "launch",
+            "mainClass": "InstanceMethods",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Methods1",
+            "request": "launch",
+            "mainClass": "Methods1",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Palindrome",
+            "request": "launch",
+            "mainClass": "Palindrome",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "PrimeNumber",
+            "request": "launch",
+            "mainClass": "PrimeNumber",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "SumEven",
+            "request": "launch",
+            "mainClass": "SumEven",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "SumOfEven",
+            "request": "launch",
+            "mainClass": "SumOfEven",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Armstrong",
+            "request": "launch",
+            "mainClass": "Armstrong",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Table",
+            "request": "launch",
+            "mainClass": "Table",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Matrix",
+            "request": "launch",
+            "mainClass": "Matrix",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "ProblemsOnLoops",
+            "request": "launch",
+            "mainClass": "ProblemsOnLoops",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Infinite",
+            "request": "launch",
+            "mainClass": "Infinite",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "HomeWork",
+            "request": "launch",
+            "mainClass": "HomeWork",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "NestedLoops",
+            "request": "launch",
+            "mainClass": "NestedLoops",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Loops",
+            "request": "launch",
+            "mainClass": "Loops",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "BitwiseDivisibility",
+            "request": "launch",
+            "mainClass": "BitwiseDivisibility",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Odd",
+            "request": "launch",
+            "mainClass": "Odd",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Atm",
+            "request": "launch",
+            "mainClass": "Atm",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "SkipMultipleOf3",
+            "request": "launch",
+            "mainClass": "SkipMultipleOf3",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Skip",
+            "request": "launch",
+            "mainClass": "Skip",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Calculator",
+            "request": "launch",
+            "mainClass": "Calculator",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Greatest",
+            "request": "launch",
+            "mainClass": "Greatest",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "PotvAndNgtv",
+            "request": "launch",
+            "mainClass": "PotvAndNgtv",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Voting",
+            "request": "launch",
+            "mainClass": "Voting",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "ContBreak",
+            "request": "launch",
+            "mainClass": "ContBreak",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "SwitchCase",
+            "request": "launch",
+            "mainClass": "SwitchCase",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Switch",
+            "request": "launch",
+            "mainClass": "Switch",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "CombineConditions",
+            "request": "launch",
+            "mainClass": "CombineConditions",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "NestedIfElseIf",
+            "request": "launch",
+            "mainClass": "NestedIfElseIf",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "NestedIfElse",
+            "request": "launch",
+            "mainClass": "NestedIfElse",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "IfElseIf",
+            "request": "launch",
+            "mainClass": "IfElseIf",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "NestedIfForJava",
+            "request": "launch",
+            "mainClass": "NestedIfForJava",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "IfAndIfElse",
+            "request": "launch",
+            "mainClass": "IfAndIfElse",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "ArthOperator",
+            "request": "launch",
+            "mainClass": "ArthOperator",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Relational",
+            "request": "launch",
+            "mainClass": "Relational",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "LargestTwo",
+            "request": "launch",
+            "mainClass": "LargestTwo",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "MergingMasking",
+            "request": "launch",
+            "mainClass": "MergingMasking",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Operators",
+            "request": "launch",
+            "mainClass": "Operators",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "BitwiseOperator",
+            "request": "launch",
+            "mainClass": "BitwiseOperator",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "CompoundAssignment",
+            "request": "launch",
+            "mainClass": "CompoundAssignment",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "IncreDec",
+            "request": "launch",
+            "mainClass": "IncreDec",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "PostIncAndPreInc",
+            "request": "launch",
+            "mainClass": "PostIncAndPreInc",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "ScannerClass",
+            "request": "launch",
+            "mainClass": "ScannerClass",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Type",
+            "request": "launch",
+            "mainClass": "Type",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "NextChar",
+            "request": "launch",
+            "mainClass": "NextChar",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "TypeCasteVsTypePromo",
+            "request": "launch",
+            "mainClass": "TypeCasteVsTypePromo",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Arth",
+            "request": "launch",
+            "mainClass": "Arth",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Arit",
+            "request": "launch",
+            "mainClass": "Arit",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "ArithmeticOperator",
+            "request": "launch",
+            "mainClass": "ArithmeticOperator",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "TwoSum",
+            "request": "launch",
+            "mainClass": "leet.TwoSum",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "StackFrames",
+            "request": "launch",
+            "mainClass": "StackFrames",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "JVMArch",
+            "request": "launch",
+            "mainClass": "JVMArch",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "UpperToLower",
+            "request": "launch",
+            "mainClass": "UpperToLower",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "TimeConversion",
+            "request": "launch",
+            "mainClass": "TimeConversion",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Marks",
+            "request": "launch",
+            "mainClass": "Marks",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
